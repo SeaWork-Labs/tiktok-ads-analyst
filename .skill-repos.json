@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "字节UG自动化投放Agent-TikTok Ads盯盘与数据分析Skill。 当用户需要对 TikTok Ads 投放数据做结构化多维度分析、核心指标解读、漏斗与受众洞察，或获取数据驱动的投放优化建议时使用。本 Skill 为高阶分析层，提供标准化分析框架与报告输出；单纯数据查询或广告搭建调整请路由至相邻 Skill。"
+}
